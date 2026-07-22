@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-ldltr-v21\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endColumns": "120",
+                        "endOffsets": "173"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "119",
+                        "endOffsets": "170"
+                    }
+                }
+            ]
+        }
+    ]
+}

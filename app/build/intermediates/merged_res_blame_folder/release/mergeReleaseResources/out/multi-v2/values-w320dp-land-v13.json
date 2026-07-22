@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-w320dp-land-v13/values-w320dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-w320dp-land\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "57,115",
+                        "endColumns": "56,63",
+                        "endOffsets": "109,174"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,112",
+                        "endColumns": "56,63",
+                        "endOffsets": "107,171"
+                    }
+                }
+            ]
+        }
+    ]
+}

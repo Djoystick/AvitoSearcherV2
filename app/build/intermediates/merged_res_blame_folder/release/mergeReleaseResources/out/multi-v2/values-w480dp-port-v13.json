@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-w480dp-port-v13/values-w480dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-w480dp-port\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "57,119,178,237,295,363",
+                        "endColumns": "60,57,57,56,66,70",
+                        "endOffsets": "113,172,231,289,357,429"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,116,174,232,289,356",
+                        "endColumns": "60,57,57,56,66,70",
+                        "endOffsets": "111,169,227,284,351,422"
+                    }
+                }
+            ]
+        }
+    ]
+}

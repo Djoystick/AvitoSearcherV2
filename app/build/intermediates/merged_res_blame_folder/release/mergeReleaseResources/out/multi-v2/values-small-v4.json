@@ -1,0 +1,43 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-small-v4/values-small-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Djoystick\\.gradle\\caches\\9.1.0\\transforms\\46a298b6308c68034ffe7e3b9dcd10da\\workspace\\transformed\\material-1.11.0\\res\\values-small-v4\\values-small-v4.xml",
+                    "from": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "128,198",
+                        "endColumns": "69,71",
+                        "endOffsets": "193,265"
+                    },
+                    "to": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "130,200",
+                        "endColumns": "69,71",
+                        "endOffsets": "195,267"
+                    }
+                },
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-small\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "57,133",
+                        "endColumns": "74,71",
+                        "endOffsets": "127,200"
+                    },
+                    "to": {
+                        "startLines": "2,5",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,272",
+                        "endColumns": "74,71",
+                        "endOffsets": "125,339"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginTop="16.0dp" android:src="@drawable/ic_icon" android:scaleType="fitCenter" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:text="@string/info" android:layout_marginHorizontal="16.0dp" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="16.0dp" android:text="@string/developer_mail" android:layout_marginHorizontal="16.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:gravity="center" android:id="@id/buttonReview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/action_review" style="@style/default_button" />
+            <Button android:gravity="center" android:id="@id/buttonOtherApps" android:visibility="gone" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/others_apps" style="@style/default_button" />
+            <Button android:gravity="center" android:id="@id/btn_changelog" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Список изменений" style="@style/default_button" />
+            <Button android:gravity="center" android:id="@id/btn_open_4pda" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Тема на 4pda" style="@style/default_button" />
+            <Button android:gravity="center" android:id="@id/buttonSendMail" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/send_mail" style="@style/default_button" />
+        </LinearLayout>
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/help_8" android:background="@drawable/gradient" android:layout_width="match_parent" android:layout_height="7.0dp" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+</LinearLayout>

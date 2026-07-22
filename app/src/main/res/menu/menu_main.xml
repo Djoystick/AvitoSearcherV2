@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_settings" android:id="@id/action_settings" android:orderInCategory="100" android:title="@string/action_settings" app:showAsAction="ifRoom" />
+    <item android:id="@id/action_unlock" android:orderInCategory="98" android:title="@string/action_unlock" app:showAsAction="never" />
+    <item android:id="@id/action_review" android:visible="false" android:orderInCategory="101" android:title="@string/action_review" app:showAsAction="never" />
+    <item android:id="@id/action_how_it_work" android:orderInCategory="106" android:title="Руководство" app:showAsAction="never" />
+    <item android:id="@id/recreate" android:visible="false" android:orderInCategory="102" android:title="Перезапустить поиски" app:showAsAction="never" />
+    <item android:id="@id/action_info" android:orderInCategory="107" android:title="@string/action_info" app:showAsAction="never" />
+    <item android:id="@id/action_stop_all" android:orderInCategory="104" android:title="Остановить поиски" app:showAsAction="never" />
+    <item android:id="@id/action_recreate" android:orderInCategory="104" android:title="Пересоздать поиски" app:showAsAction="never" />
+    <item android:id="@id/action_not_work" android:orderInCategory="105" android:title="Если не работает?" app:showAsAction="never" />
+    <item android:id="@id/action_test" android:visible="@bool/isDeveloper" android:title="Сервисное меню" />
+</menu>

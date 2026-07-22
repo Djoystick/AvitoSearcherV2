@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+    <style name="AppTheme.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar" />
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.MaterialComponents.Light" />
+    <style name="TextLabel" parent="ThemeOverlay.AppCompat.Light" />
+    <style name="default_button" parent="Widget.MaterialComponents.Button" />
+    <style name="PreferenceSummaryTextStyle" parent="TextAppearance.MaterialComponents.Caption" />
+    <style name="TextAppearance.Compat.Notification.Time.Media" parent="TextAppearance.Compat.Notification.Time" />
+    <style name="TextAppearance.Compat.Notification.Info.Media" parent="TextAppearance.Compat.Notification.Info" />
+
+</resources>

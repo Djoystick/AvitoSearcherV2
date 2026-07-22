@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="Поиск">
+        <SwitchPreference android:title="Искать только через Wi-Fi" android:key="only_wifi" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Уведомления" android:key="group_notifications">
+        <Preference android:title="Настройки уведомлений" android:key="key_notification_settings" android:summary="Регулируются системой" />
+        <SwitchPreference android:enabled="false" android:title="Включены" android:key="key_notifications_enabled" />
+        <Preference android:enabled="false" android:title="Звук" android:key="notifications_new_message_ringtone" />
+        <SwitchPreference android:enabled="false" android:title="Вибрация" android:key="notifications_new_message" android:defaultValue="true" />
+        <ListPreference android:entries="@array/open_notifications_type_names" android:title="Способ открытия уведомлений" android:key="key_open_notifications_type" android:summary="В какой программе будут открываться найденные уведомления" android:defaultValue="browser" android:dialogTitle="Выберите способ открытия уведомлений" android:entryValues="@array/open_notifications_type_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Экспорт/импорт автопоисков" android:key="group_export_import" app:isPreferenceVisible="@bool/feature_export_import">
+        <Preference android:title="Экспортировать в файл ..." android:key="key_export" />
+        <Preference android:title="Импортировать из файла ..." android:key="key_import" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Обновления" android:key="group_updates">
+        <SwitchPreference android:title="Получать Beta сборки для обновления" android:key="key_beta_updates_enabled" android:summary="Получение тестовых сборок приложения для обновления.\n\nВнимание: сборки могут быть нестабильны, либо работать некорректно" android:defaultValue="false" app:isPreferenceVisible="@bool/feature_beta_updates" />
+        <Preference android:title="Очистить список игнорируемых версий" android:key="key_clear_ignored_versions_list" android:summary="Версии приложения, которые не предлагаются к обновлению" />
+    </PreferenceCategory>
+</PreferenceScreen>

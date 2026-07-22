@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-sw600dp\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "244"
+                    },
+                    "to": {
+                        "startLines": "21",
+                        "startColumns": "4",
+                        "startOffsets": "1382",
+                        "endLines": "24",
+                        "endColumns": "12",
+                        "endOffsets": "1566"
+                    }
+                },
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-sw600dp\\integers.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endColumns": "62",
+                        "endOffsets": "115"
+                    },
+                    "to": {
+                        "startLines": "20",
+                        "startColumns": "4",
+                        "startOffsets": "1319",
+                        "endColumns": "62",
+                        "endOffsets": "1377"
+                    }
+                },
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-sw600dp\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "57,129,201,274,351,430,492,566,637,700,773,847,922,983,1044,1151,1218,1277",
+                        "endColumns": "70,70,71,75,77,60,72,69,61,71,72,73,59,59,105,65,57,60",
+                        "endOffsets": "123,195,268,345,424,486,560,631,694,767,841,916,977,1038,1145,1212,1271,1333"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,126,197,269,345,423,484,557,627,689,761,834,908,968,1028,1134,1200,1258",
+                        "endColumns": "70,70,71,75,77,60,72,69,61,71,72,73,59,59,105,65,57,60",
+                        "endOffsets": "121,192,264,340,418,479,552,622,684,756,829,903,963,1023,1129,1195,1253,1314"
+                    }
+                }
+            ]
+        }
+    ]
+}

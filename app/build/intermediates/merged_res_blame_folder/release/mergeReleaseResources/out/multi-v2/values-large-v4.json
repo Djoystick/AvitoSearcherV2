@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-large-v4/values-large-v4.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-large\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "57,119,187,250,317,379,444",
+                        "endColumns": "60,66,61,65,60,63,62",
+                        "endOffsets": "113,181,244,311,373,438,502"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,116,183,245,311,372,436",
+                        "endColumns": "60,66,61,65,60,63,62",
+                        "endOffsets": "111,178,240,306,367,431,494"
+                    }
+                },
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-large\\styles.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,12",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "57,170,295,426,569,1041",
+                        "endLines": "2,3,4,5,11,17",
+                        "endColumns": "111,123,129,141,12,12",
+                        "endOffsets": "164,289,420,563,1035,1509"
+                    },
+                    "to": {
+                        "startLines": "9,10,13,14,15,21",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "499,610,963,1092,1233,1699",
+                        "endLines": "9,10,13,14,20,26",
+                        "endColumns": "110,122,128,140,12,12",
+                        "endOffsets": "605,728,1087,1228,1694,2162"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Djoystick\\.gradle\\caches\\9.1.0\\transforms\\46a298b6308c68034ffe7e3b9dcd10da\\workspace\\transformed\\material-1.11.0\\res\\values-large-v4\\values-large-v4.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,169",
+                        "endColumns": "113,115",
+                        "endOffsets": "164,280"
+                    },
+                    "to": {
+                        "startLines": "11,12",
+                        "startColumns": "4,4",
+                        "startOffsets": "733,847",
+                        "endColumns": "113,115",
+                        "endOffsets": "842,958"
+                    }
+                }
+            ]
+        }
+    ]
+}

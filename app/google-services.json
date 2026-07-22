@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627387416561",
+    "project_id": "avitosearcherv2",
+    "storage_bucket": "avitosearcherv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627387416561:android:99d2227f6b0e6081784e50",
+        "android_client_info": {
+          "package_name": "com.example.avitosearcherv2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS4n2rgYGRCZAYd01u0ZJslgZzsHzGOhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

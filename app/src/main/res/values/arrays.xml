@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="open_notifications_type_names">
+        <item>В браузерах (рекомендуется)</item>
+        <item>Определяется системой (старое поведение)</item>
+        <item>Внутри приложения автопоиска</item>
+    </string-array>
+    <string-array name="open_notifications_type_values">
+        <item>browser</item>
+        <item>system</item>
+        <item>internal</item>
+    </string-array>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">627387416561</string>
+    <string name="google_api_key" translatable="false">AIzaSyCS4n2rgYGRCZAYd01u0ZJslgZzsHzGOhA</string>
+    <string name="google_app_id" translatable="false">1:627387416561:android:99d2227f6b0e6081784e50</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCS4n2rgYGRCZAYd01u0ZJslgZzsHzGOhA</string>
+    <string name="google_storage_bucket" translatable="false">avitosearcherv2.firebasestorage.app</string>
+    <string name="project_id" translatable="false">avitosearcherv2</string>
+</resources>

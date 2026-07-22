@@ -1,0 +1,43 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avitosearcherv2.app-mergeReleaseResources-72:/values-h480dp-land-v13/values-h480dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "H:\\Work\\AntigravityProject\\AvitoSearcherV2\\app\\src\\main\\res\\values-h480dp-land\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "57,119,178,237,295,367",
+                        "endColumns": "60,57,57,56,70,70",
+                        "endOffsets": "113,172,231,289,361,433"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,7,9,10",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,116,174,364,486,557",
+                        "endColumns": "60,57,57,56,70,70",
+                        "endOffsets": "111,169,227,416,552,623"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Djoystick\\.gradle\\caches\\9.1.0\\transforms\\46a298b6308c68034ffe7e3b9dcd10da\\workspace\\transformed\\material-1.11.0\\res\\values-h480dp-land-v13\\values-h480dp-land-v13.xml",
+                    "from": {
+                        "startLines": "5,6,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "226,293,413",
+                        "endColumns": "66,64,64",
+                        "endOffsets": "288,353,473"
+                    },
+                    "to": {
+                        "startLines": "5,6,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "232,299,421",
+                        "endColumns": "66,64,64",
+                        "endOffsets": "294,359,481"
+                    }
+                }
+            ]
+        }
+    ]
+}

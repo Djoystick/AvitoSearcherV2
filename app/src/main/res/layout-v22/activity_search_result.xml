@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_query_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Название автопоиска: " />
+                <TextView android:textColor="#212121" android:ellipsize="end" android:id="@id/tv_search_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+            </LinearLayout>
+            <TextView android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Результаты могут отличаться от результатов с сайта, т.к. некоторые рекламные объявления скрыты" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_articles" android:paddingTop="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_error" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp">
+            <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ошибка загрузки объявлений" />
+            <Button android:id="@id/btn_repeat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dp" android:text="Повторить" />
+            <Button android:id="@id/btn_open_browser" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Открыть в браузере" />
+            <Button android:id="@id/btn_send_developer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Отправить информацию разработчику" />
+        </LinearLayout>
+        <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:layout_width="64.0dp" android:layout_height="64.0dp" />
+    </FrameLayout>
+</LinearLayout>
